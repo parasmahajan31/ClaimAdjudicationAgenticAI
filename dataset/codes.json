@@ -1,0 +1,141 @@
+{
+  "icd_10_codes": [
+    {
+      "code": "I10",
+      "description": "Essential hypertension"
+    },
+    {
+      "code": "E11.9",
+      "description": "Type 2 diabetes mellitus"
+    },
+    {
+      "code": "J44.9",
+      "description": "COPD"
+    },
+    {
+      "code": "M54.5",
+      "description": "Low back pain"
+    },
+    {
+      "code": "E78.5",
+      "description": "Hyperlipidemia"
+    },
+    {
+      "code": "F41.9",
+      "description": "Anxiety disorder"
+    },
+    {
+      "code": "K21.9",
+      "description": "GERD"
+    },
+    {
+      "code": "I50.9",
+      "description": "Heart failure"
+    },
+    {
+      "code": "G89.29",
+      "description": "Chronic pain"
+    },
+    {
+      "code": "B34.9",
+      "description": "Viral infection"
+    },
+    {
+      "code": "N18.3",
+      "description": "CKD stage 3b"
+    },
+    {
+      "code": "E66.9",
+      "description": "Obesity"
+    },
+    {
+      "code": "M19.90",
+      "description": "Osteoarthritis"
+    },
+    {
+      "code": "F32.9",
+      "description": "Depression"
+    },
+    {
+      "code": "I63.9",
+      "description": "Stroke"
+    }
+  ],
+  "cpt_codes": [
+    {
+      "code": "99213",
+      "description": "Office visit - low-moderate complexity",
+      "typical_fee": 150
+    },
+    {
+      "code": "99214",
+      "description": "Office visit - moderate-high complexity",
+      "typical_fee": 200
+    },
+    {
+      "code": "99215",
+      "description": "Office visit - high complexity",
+      "typical_fee": 250
+    },
+    {
+      "code": "99396",
+      "description": "Preventive visit 40-64",
+      "typical_fee": 180
+    },
+    {
+      "code": "99397",
+      "description": "Preventive visit 65+",
+      "typical_fee": 200
+    },
+    {
+      "code": "80053",
+      "description": "Metabolic panel",
+      "typical_fee": 120
+    },
+    {
+      "code": "85025",
+      "description": "Complete blood count",
+      "typical_fee": 85
+    },
+    {
+      "code": "99285",
+      "description": "Emergency visit - high severity",
+      "typical_fee": 500
+    },
+    {
+      "code": "93000",
+      "description": "EKG",
+      "typical_fee": 75
+    },
+    {
+      "code": "45378",
+      "description": "Colonoscopy",
+      "typical_fee": 1200
+    },
+    {
+      "code": "99204",
+      "description": "New patient - moderate-high",
+      "typical_fee": 300
+    },
+    {
+      "code": "99205",
+      "description": "New patient - high complexity",
+      "typical_fee": 400
+    },
+    {
+      "code": "70450",
+      "description": "CT head",
+      "typical_fee": 600
+    },
+    {
+      "code": "73610",
+      "description": "Ankle x-ray",
+      "typical_fee": 140
+    },
+    {
+      "code": "99281",
+      "description": "Emergency - minor",
+      "typical_fee": 150
+    }
+  ]
+}

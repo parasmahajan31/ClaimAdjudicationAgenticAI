@@ -1,0 +1,1 @@
+{"claim_id": "TEST1000", "policy_id": "POL5723", "model": "llama3.2:3b", "decision": "Human Review", "reasoning": "Out of network, no policy ID match, primary diagnosis not covered for procedure code, age/gender not in range, preauth required but not needed", "elapsed_sec": 155.80974888801575}

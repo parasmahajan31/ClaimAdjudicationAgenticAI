@@ -1,0 +1,50 @@
+[
+  {
+    "ts": 1762640652.323999,
+    "transcript": [
+      " {\"decision\":\"DENY\",\"reason\":\"Age is outside the policy range (36 > 60)\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Age is outside the policy range (36 > 60)"
+    },
+    "latency_sec": 34.893,
+    "error": ""
+  },
+  {
+    "ts": 1762641207.1310325,
+    "transcript": [
+      " {\"decision\":\"DENY\",\"reason\":\"Age is outside the policy range (36 > 60)\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Age is outside the policy range (36 > 60)"
+    },
+    "latency_sec": 32.015,
+    "error": ""
+  },
+  {
+    "ts": 1762641556.7042332,
+    "transcript": [
+      " {\"decision\":\"DENY\",\"reason\":\"Age is outside the policy range (36 > 60)\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Age is outside the policy range (36 > 60)"
+    },
+    "latency_sec": 35.078,
+    "error": ""
+  },
+  {
+    "ts": 1762641967.489146,
+    "transcript": [
+      " {\"decision\":\"DENY\",\"reason\":\"Age is outside the policy range (36 > 60)\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Age is outside the policy range (36 > 60)"
+    },
+    "latency_sec": 34.634,
+    "error": ""
+  }
+]

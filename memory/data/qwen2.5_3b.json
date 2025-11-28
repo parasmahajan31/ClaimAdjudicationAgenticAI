@@ -1,0 +1,72 @@
+[
+  {
+    "ts": 1762640585.0469506,
+    "transcript": [
+      "Check if the claim should PASS or DENY using the policy rules. Return ONLY JSON.",
+      "",
+      "{\"name\": \"Arun Kumar\", \"age\": 36, \"policyId\": \"POL-7788\"}",
+      "{\"policyNumber\": \"POL-7788\", \"ageMin\": 18, \"ageMax\": 60}",
+      "{\"decision\":\"DENY\",\"reason\":\"Claimant is 36 years old which is outside the allowed age range of 18 to 60.\"}",
+      "{\"decision\": \"DENY\", \"reason\": \"Claimant is 36 years old which is outside the allowed age range of 18 to 60.\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Claimant is 36 years old which is outside the allowed age range of 18 to 60."
+    },
+    "latency_sec": 30.81,
+    "error": ""
+  },
+  {
+    "ts": 1762641144.5010319,
+    "transcript": [
+      "Check if the claim should PASS or DENY using the policy rules. Return ONLY JSON.",
+      "",
+      "{\"name\": \"Arun Kumar\", \"age\": 36, \"policyId\": \"POL-7788\"}",
+      "{\"policyNumber\": \"POL-7788\", \"ageMin\": 18, \"ageMax\": 60}",
+      "{\"decision\":\"DENY\",\"reason\":\"Claimant is 36 years old which is outside the allowed age range of 18 to 60.\"}",
+      "{\"decision\": \"DENY\", \"reason\": \"Claimant is 36 years old which is outside the allowed age range of 18 to 60.\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Claimant is 36 years old which is outside the allowed age range of 18 to 60."
+    },
+    "latency_sec": 28.066,
+    "error": ""
+  },
+  {
+    "ts": 1762641488.7059495,
+    "transcript": [
+      "Check if the claim should PASS or DENY using the policy rules. Return ONLY JSON.",
+      "",
+      "{\"name\": \"Arun Kumar\", \"age\": 36, \"policyId\": \"POL-7788\"}",
+      "{\"policyNumber\": \"POL-7788\", \"ageMin\": 18, \"ageMax\": 60}",
+      "{\"matches\": false, \"explanation\": \"Compare tool failed: NotFoundError: Error code: 404 - {'error': {'message': \\\"model 'llom' not found\\\", 'type': 'api_error', 'param': None, 'code': None}}\"}",
+      "{\"decision\":\"DENY\",\"reason\":\"Claim does not satisfy the policy criteria.\"}",
+      "{\"decision\": \"DENY\", \"reason\": \"Claim does not satisfy the policy criteria.\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Claim does not satisfy the policy criteria."
+    },
+    "latency_sec": 41.034,
+    "error": ""
+  },
+  {
+    "ts": 1762641901.8518486,
+    "transcript": [
+      "Check if the claim should PASS or DENY using the policy rules. Return ONLY JSON.",
+      "",
+      "{\"name\": \"Arun Kumar\", \"age\": 36, \"policyId\": \"POL-7788\"}",
+      "{\"policyNumber\": \"POL-7788\", \"ageMin\": 18, \"ageMax\": 60}",
+      "{\"matches\": false, \"explanation\": \"Compare tool failed: NotFoundError: Error code: 404 - {'error': {'message': \\\"model 'llom' not found\\\", 'type': 'api_error', 'param': None, 'code': None}}\"}",
+      "{\"decision\":\"DENY\",\"reason\":\"Claim does not satisfy the policy criteria.\"}",
+      "{\"decision\": \"DENY\", \"reason\": \"Claim does not satisfy the policy criteria.\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Claim does not satisfy the policy criteria."
+    },
+    "latency_sec": 41.284,
+    "error": ""
+  }
+]

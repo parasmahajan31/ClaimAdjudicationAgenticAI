@@ -1,0 +1,50 @@
+[
+  {
+    "ts": 1762640617.4265497,
+    "transcript": [
+      " {\"decision\":\"DENY\",\"reason\":\"Age out of range (36 > 60 and < 18)\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Age out of range (36 > 60 and < 18)"
+    },
+    "latency_sec": 32.375,
+    "error": ""
+  },
+  {
+    "ts": 1762641175.0955465,
+    "transcript": [
+      " {\"decision\":\"DENY\",\"reason\":\"Age out of range (36 > 60 and < 18)\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Age out of range (36 > 60 and < 18)"
+    },
+    "latency_sec": 30.579,
+    "error": ""
+  },
+  {
+    "ts": 1762641521.609994,
+    "transcript": [
+      " {\"decision\":\"DENY\",\"reason\":\"Age out of range (36 > 60 and < 18)\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Age out of range (36 > 60 and < 18)"
+    },
+    "latency_sec": 32.883,
+    "error": ""
+  },
+  {
+    "ts": 1762641932.8357272,
+    "transcript": [
+      " {\"decision\":\"DENY\",\"reason\":\"Age out of range (36 > 60 and < 18)\"}"
+    ],
+    "decision": {
+      "decision": "DENY",
+      "reason": "Age out of range (36 > 60 and < 18)"
+    },
+    "latency_sec": 30.964,
+    "error": ""
+  }
+]

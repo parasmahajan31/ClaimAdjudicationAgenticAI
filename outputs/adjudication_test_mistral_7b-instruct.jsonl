@@ -1,0 +1,1 @@
+{"claim_id": "TEST1000", "policy_id": "POL5723", "model": "mistral:7b-instruct", "decision": null, "reasoning": null, "error": "No result", "elapsed_sec": 863.2510645389557}

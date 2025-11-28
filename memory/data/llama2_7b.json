@@ -1,0 +1,50 @@
+[
+  {
+    "ts": 1762640691.3480926,
+    "transcript": [
+      "\nBased on the provided CLAIM and POLICY, I have decided that the claim should PASS. Here is the reason:\n\n{\"decision\":\"PASS\",\"reason\":\"The claimant's age (36) falls within the policy's age range (18-60).\"}\n\nPlease let me know if you have any further questions or concerns!"
+    ],
+    "decision": {
+      "decision": "PASS",
+      "reason": "The claimant's age (36) falls within the policy's age range (18-60)."
+    },
+    "latency_sec": 39.018,
+    "error": ""
+  },
+  {
+    "ts": 1762641246.4221148,
+    "transcript": [
+      "\nBased on the provided CLAIM and POLICY, I have decided that the claim should PASS. Here is the reason:\n\n{\"decision\":\"PASS\",\"reason\":\"The claimant's age (36) falls within the policy's age range (18-60).\"}\n\nPlease let me know if you have any further questions or concerns!"
+    ],
+    "decision": {
+      "decision": "PASS",
+      "reason": "The claimant's age (36) falls within the policy's age range (18-60)."
+    },
+    "latency_sec": 39.27,
+    "error": ""
+  },
+  {
+    "ts": 1762641597.1291776,
+    "transcript": [
+      "\nBased on the provided CLAIM and POLICY, I have decided that the claim should PASS. Here is the reason:\n\n{\"decision\":\"PASS\",\"reason\":\"The claimant's age (36) falls within the policy's age range (18-60).\"}\n\nPlease let me know if you have any further questions or concerns!"
+    ],
+    "decision": {
+      "decision": "PASS",
+      "reason": "The claimant's age (36) falls within the policy's age range (18-60)."
+    },
+    "latency_sec": 40.405,
+    "error": ""
+  },
+  {
+    "ts": 1762642006.5917888,
+    "transcript": [
+      "\nBased on the provided CLAIM and POLICY, I have decided that the claim should PASS. Here is the reason:\n\n{\"decision\":\"PASS\",\"reason\":\"The claimant's age (36) falls within the policy's age range (18-60).\"}\n\nPlease let me know if you have any further questions or concerns!"
+    ],
+    "decision": {
+      "decision": "PASS",
+      "reason": "The claimant's age (36) falls within the policy's age range (18-60)."
+    },
+    "latency_sec": 39.085,
+    "error": ""
+  }
+]
