@@ -1,0 +1,2 @@
+import simple_adjudication_agent
+print(simple_adjudication_agent.__doc__)

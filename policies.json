@@ -1,0 +1,29 @@
+{
+  "policies": [
+    {
+      "policyid": "POL001",
+      "planname": "Basic Health Plan",
+      "procedurecode": "CODE123",
+      "covereddiagnosis": ["D001", "D002"],
+      "agerange": {"min": 18, "max": 65},
+      "gender": "Any",
+      "requirespreauthorization": true,
+      "notes": "Annual checkup coverage",
+      "effective_from": "2023-01-01",
+      "jurisdiction": "NY"
+    },
+    {
+      "policyid": "POL002", 
+      "planname": "Premium Health Plan",
+      "procedurecode": "CODE456",
+      "covereddiagnosis": ["D003"],
+      "agerange": {"min": 0, "max": 100},
+      "gender": "F",
+      "requirespreauthorization": false,
+      "notes": "Maternity coverage",
+      "effective_from": "2023-01-01",
+      "effective_to": "2024-12-31",
+      "jurisdiction": "CA"
+    }
+  ]
+}
